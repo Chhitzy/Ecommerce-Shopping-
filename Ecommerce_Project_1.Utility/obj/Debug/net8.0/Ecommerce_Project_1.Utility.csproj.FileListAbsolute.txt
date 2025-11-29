@@ -1,0 +1,12 @@
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommerce_Project_1.Utility\bin\Debug\net8.0\Ecommerce_Project_1.Utility.deps.json
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommerce_Project_1.Utility\bin\Debug\net8.0\Ecommerce_Project_1.Utility.dll
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommerce_Project_1.Utility\bin\Debug\net8.0\Ecommerce_Project_1.Utility.pdb
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommerce_Project_1.Utility\obj\Debug\net8.0\Ecommerce_Project_1.Utility.csproj.AssemblyReference.cache
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommerce_Project_1.Utility\obj\Debug\net8.0\Ecommerce_Project_1.Utility.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommerce_Project_1.Utility\obj\Debug\net8.0\Ecommerce_Project_1.Utility.AssemblyInfoInputs.cache
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommerce_Project_1.Utility\obj\Debug\net8.0\Ecommerce_Project_1.Utility.AssemblyInfo.cs
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommerce_Project_1.Utility\obj\Debug\net8.0\Ecommerce_Project_1.Utility.csproj.CoreCompileInputs.cache
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommerce_Project_1.Utility\obj\Debug\net8.0\Ecommerce_Project_1.Utility.dll
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommerce_Project_1.Utility\obj\Debug\net8.0\refint\Ecommerce_Project_1.Utility.dll
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommerce_Project_1.Utility\obj\Debug\net8.0\Ecommerce_Project_1.Utility.pdb
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommerce_Project_1.Utility\obj\Debug\net8.0\ref\Ecommerce_Project_1.Utility.dll

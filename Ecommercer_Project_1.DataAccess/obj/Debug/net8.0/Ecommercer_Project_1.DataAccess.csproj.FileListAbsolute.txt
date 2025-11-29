@@ -1,0 +1,17 @@
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\bin\Debug\net8.0\Ecommercer_Project_1.DataAccess.deps.json
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\bin\Debug\net8.0\Ecommercer_Project_1.DataAccess.runtimeconfig.json
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\bin\Debug\net8.0\Ecommercer_Project_1.DataAccess.dll
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\bin\Debug\net8.0\Ecommercer_Project_1.DataAccess.pdb
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\bin\Debug\net8.0\Ecommerce_Project_1.Models.dll
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\bin\Debug\net8.0\Ecommerce_Project_1.Models.pdb
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\obj\Debug\net8.0\Ecommercer_Project_1.DataAccess.csproj.AssemblyReference.cache
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\obj\Debug\net8.0\Ecommercer_Project_1.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\obj\Debug\net8.0\Ecommercer_Project_1.DataAccess.AssemblyInfoInputs.cache
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\obj\Debug\net8.0\Ecommercer_Project_1.DataAccess.AssemblyInfo.cs
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\obj\Debug\net8.0\Ecommercer_Project_1.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\obj\Debug\net8.0\Ecommerc.94F8FC7C.Up2Date
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\obj\Debug\net8.0\Ecommercer_Project_1.DataAccess.dll
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\obj\Debug\net8.0\refint\Ecommercer_Project_1.DataAccess.dll
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\obj\Debug\net8.0\Ecommercer_Project_1.DataAccess.pdb
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\obj\Debug\net8.0\Ecommercer_Project_1.DataAccess.genruntimeconfig.cache
+C:\Users\Risha\source\repos\Ecommerce_Project_1\Ecommercer_Project_1.DataAccess\obj\Debug\net8.0\ref\Ecommercer_Project_1.DataAccess.dll
